@@ -1,5 +1,5 @@
 {
-  "generated_at_kst": "2026-11-28T12:44:29.382054+09:00",
+  "generated_at_kst": "2026-11-29T11:51:43.366176+09:00",
   "status": "complete",
   "quote_provider": "npay",
   "records": [
@@ -95,9 +95,9 @@
       "name": "USD/KRW",
       "symbol": "FX_USDKRW",
       "session_date": "2026-11-27",
-      "close": 1336.5,
+      "close": 1337.5,
       "previous_close": 1344.0,
-      "change_pct": -0.558,
+      "change_pct": -0.484,
       "source": "Npay 증권",
       "source_url": "https://api.stock.naver.com/marketindex/exchange/FX_USDKRW/prices",
       "currency_or_unit": "KRW per USD"
@@ -107,7 +107,7 @@
   "notice": "Research data; verify timestamps, exchange holidays and licensing before publishing.",
   "market_context": {
     "status": "complete",
-    "collected_at_kst": "2026-11-28T12:44:36.633186+09:00",
+    "collected_at_kst": "2026-11-29T11:51:48.282193+09:00",
     "markets": [
       {
         "market": "KOSPI",
@@ -157,7 +157,7 @@
   "sector_snapshot": {
     "status": "complete",
     "session_date": "2026-11-27",
-    "asof_kst": "2026-11-27T19:10:00+09:00",
+    "asof_kst": "2026-11-27T19:40:00+09:00",
     "source": "오늘의종목",
     "source_url": "https://todaystk.kr/market/2026-11-27",
     "scope": "원문에 표시된 주요 업종 24개",
@@ -286,6 +286,6 @@
         "representative": "KCC"
       }
     ],
-    "collected_at_kst": "2026-11-28T12:44:37.813011+09:00"
+    "collected_at_kst": "2026-11-29T11:51:49.446710+09:00"
   }
 }
