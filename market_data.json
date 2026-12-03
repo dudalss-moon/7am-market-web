@@ -1,5 +1,5 @@
 {
-  "generated_at_kst": "2026-12-04T06:22:14.963757+09:00",
+  "generated_at_kst": "2026-12-04T07:05:59.283742+09:00",
   "status": "complete",
   "quote_provider": "npay",
   "records": [
@@ -33,7 +33,7 @@
       "previous_close": 7401.26,
       "change_pct": 0.064,
       "source": "Npay 증권",
-      "source_url": "https://api.stock.naver.com/index/.INX/basic",
+      "source_url": "https://api.stock.naver.com/index/.INX/price",
       "currency_or_unit": "index / local listing currency"
     },
     {
@@ -55,7 +55,7 @@
       "previous_close": 51257.32,
       "change_pct": -0.196,
       "source": "Npay 증권",
-      "source_url": "https://api.stock.naver.com/index/.DJI/basic",
+      "source_url": "https://api.stock.naver.com/index/.DJI/price",
       "currency_or_unit": "index / local listing currency"
     },
     {
@@ -107,7 +107,7 @@
   "notice": "Research data; verify timestamps, exchange holidays and licensing before publishing.",
   "market_context": {
     "status": "complete",
-    "collected_at_kst": "2026-12-04T06:22:23.577661+09:00",
+    "collected_at_kst": "2026-12-04T07:06:06.130886+09:00",
     "markets": [
       {
         "market": "KOSPI",
@@ -286,6 +286,6 @@
         "representative": "KCC"
       }
     ],
-    "collected_at_kst": "2026-12-04T06:22:25.030549+09:00"
+    "collected_at_kst": "2026-12-04T07:06:07.103001+09:00"
   }
 }
