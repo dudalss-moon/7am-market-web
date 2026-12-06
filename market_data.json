@@ -1,5 +1,5 @@
 {
-  "generated_at_kst": "2026-12-06T07:05:59.988600+09:00",
+  "generated_at_kst": "2026-12-06T11:59:43.946051+09:00",
   "status": "complete",
   "quote_provider": "npay",
   "records": [
@@ -95,9 +95,9 @@
       "name": "USD/KRW",
       "symbol": "FX_USDKRW",
       "session_date": "2026-12-04",
-      "close": 1320.0,
+      "close": 1320.6,
       "previous_close": 1321.0,
-      "change_pct": -0.076,
+      "change_pct": -0.03,
       "source": "Npay 증권",
       "source_url": "https://api.stock.naver.com/marketindex/exchange/FX_USDKRW/prices",
       "currency_or_unit": "KRW per USD"
@@ -107,7 +107,7 @@
   "notice": "Research data; verify timestamps, exchange holidays and licensing before publishing.",
   "market_context": {
     "status": "complete",
-    "collected_at_kst": "2026-12-06T07:06:07.154306+09:00",
+    "collected_at_kst": "2026-12-06T11:59:51.491382+09:00",
     "markets": [
       {
         "market": "KOSPI",
@@ -286,6 +286,6 @@
         "representative": "KCC"
       }
     ],
-    "collected_at_kst": "2026-12-06T07:06:09.344223+09:00"
+    "collected_at_kst": "2026-12-06T11:59:52.915392+09:00"
   }
 }
