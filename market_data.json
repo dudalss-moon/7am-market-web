@@ -1,5 +1,5 @@
 {
-  "generated_at_kst": "2026-12-08T06:59:44.143667+09:00",
+  "generated_at_kst": "2026-12-08T07:00:14.892511+09:00",
   "status": "complete",
   "quote_provider": "npay",
   "records": [
@@ -107,7 +107,7 @@
   "notice": "Research data; verify timestamps, exchange holidays and licensing before publishing.",
   "market_context": {
     "status": "complete",
-    "collected_at_kst": "2026-12-08T06:59:48.964924+09:00",
+    "collected_at_kst": "2026-12-08T07:00:22.398421+09:00",
     "markets": [
       {
         "market": "KOSPI",
@@ -286,6 +286,6 @@
         "representative": "LG디스플레이"
       }
     ],
-    "collected_at_kst": "2026-12-08T06:59:49.844770+09:00"
+    "collected_at_kst": "2026-12-08T07:00:23.708732+09:00"
   }
 }
