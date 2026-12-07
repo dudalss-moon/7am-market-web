@@ -1,5 +1,5 @@
 {
-  "generated_at_kst": "2026-12-07T06:59:17.593112+09:00",
+  "generated_at_kst": "2026-12-07T12:01:55.707375+09:00",
   "status": "complete",
   "quote_provider": "npay",
   "records": [
@@ -106,53 +106,13 @@
   "failures": {},
   "notice": "Research data; verify timestamps, exchange holidays and licensing before publishing.",
   "market_context": {
-    "status": "complete",
-    "collected_at_kst": "2026-12-07T06:59:24.270372+09:00",
-    "markets": [
-      {
-        "market": "KOSPI",
-        "session_date": "2026-12-04",
-        "asof_kst": "2026-12-04T20:15:00+09:00",
-        "source": "Npay 증권",
-        "source_url": "https://m.stock.naver.com/domestic/index/KOSPI/total",
-        "scope": "네이버 지수 화면 집계",
-        "breadth": {
-          "advancing": 127,
-          "unchanged": 24,
-          "declining": 759,
-          "upper_limit": 1,
-          "lower_limit": 0
-        },
-        "net_buy": {
-          "individual": -4142,
-          "foreign": -10079,
-          "institution": 4706
-        },
-        "flow_unit": "억원"
-      },
-      {
-        "market": "KOSDAQ",
-        "session_date": "2026-12-04",
-        "asof_kst": "2026-12-04T20:15:00+09:00",
-        "source": "Npay 증권",
-        "source_url": "https://m.stock.naver.com/domestic/index/KOSDAQ/total",
-        "scope": "네이버 지수 화면 집계",
-        "breadth": {
-          "advancing": 288,
-          "unchanged": 58,
-          "declining": 1404,
-          "upper_limit": 8,
-          "lower_limit": 0
-        },
-        "net_buy": {
-          "individual": 3196,
-          "foreign": 1247,
-          "institution": -4361
-        },
-        "flow_unit": "억원"
-      }
-    ],
-    "failures": {}
+    "status": "unavailable",
+    "collected_at_kst": "2026-12-07T12:02:01.740233+09:00",
+    "markets": [],
+    "failures": {
+      "KOSPI": "ValueError: Source market is not closed",
+      "KOSDAQ": "ValueError: Source market is not closed"
+    }
   },
   "sector_snapshot": {
     "status": "complete",
@@ -286,6 +246,6 @@
         "representative": "KCC"
       }
     ],
-    "collected_at_kst": "2026-12-07T06:59:25.604725+09:00"
+    "collected_at_kst": "2026-12-07T12:02:02.841243+09:00"
   }
 }
