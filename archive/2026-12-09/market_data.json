@@ -1,5 +1,5 @@
 {
-  "generated_at_kst": "2026-12-09T07:01:01.464963+09:00",
+  "generated_at_kst": "2026-12-09T15:29:39.933990+09:00",
   "status": "complete",
   "quote_provider": "npay",
   "records": [
@@ -44,7 +44,7 @@
       "previous_close": 23826.04,
       "change_pct": 0.84,
       "source": "Npay 증권",
-      "source_url": "https://api.stock.naver.com/index/.IXIC/basic",
+      "source_url": "https://api.stock.naver.com/index/.IXIC/price",
       "currency_or_unit": "index / local listing currency"
     },
     {
@@ -95,9 +95,9 @@
       "name": "USD/KRW",
       "symbol": "FX_USDKRW",
       "session_date": "2026-12-08",
-      "close": 1319.0,
+      "close": 1319.5,
       "previous_close": 1313.0,
-      "change_pct": 0.457,
+      "change_pct": 0.495,
       "source": "Npay 증권",
       "source_url": "https://api.stock.naver.com/marketindex/exchange/FX_USDKRW/prices",
       "currency_or_unit": "KRW per USD"
@@ -106,53 +106,13 @@
   "failures": {},
   "notice": "Research data; verify timestamps, exchange holidays and licensing before publishing.",
   "market_context": {
-    "status": "complete",
-    "collected_at_kst": "2026-12-09T07:01:07.956470+09:00",
-    "markets": [
-      {
-        "market": "KOSPI",
-        "session_date": "2026-12-08",
-        "asof_kst": "2026-12-08T20:15:00+09:00",
-        "source": "Npay 증권",
-        "source_url": "https://m.stock.naver.com/domestic/index/KOSPI/total",
-        "scope": "네이버 지수 화면 집계",
-        "breadth": {
-          "advancing": 724,
-          "unchanged": 28,
-          "declining": 158,
-          "upper_limit": 1,
-          "lower_limit": 0
-        },
-        "net_buy": {
-          "individual": -1523,
-          "foreign": -10520,
-          "institution": 2850
-        },
-        "flow_unit": "억원"
-      },
-      {
-        "market": "KOSDAQ",
-        "session_date": "2026-12-08",
-        "asof_kst": "2026-12-08T20:15:00+09:00",
-        "source": "Npay 증권",
-        "source_url": "https://m.stock.naver.com/domestic/index/KOSDAQ/total",
-        "scope": "네이버 지수 화면 집계",
-        "breadth": {
-          "advancing": 1336,
-          "unchanged": 60,
-          "declining": 354,
-          "upper_limit": 8,
-          "lower_limit": 1
-        },
-        "net_buy": {
-          "individual": 10,
-          "foreign": -943,
-          "institution": 877
-        },
-        "flow_unit": "억원"
-      }
-    ],
-    "failures": {}
+    "status": "unavailable",
+    "collected_at_kst": "2026-12-09T15:29:46.583844+09:00",
+    "markets": [],
+    "failures": {
+      "KOSPI": "ValueError: Source market is not closed",
+      "KOSDAQ": "ValueError: Source market is not closed"
+    }
   },
   "sector_snapshot": {
     "status": "complete",
@@ -286,6 +246,6 @@
         "representative": "LG디스플레이"
       }
     ],
-    "collected_at_kst": "2026-12-09T07:01:08.929926+09:00"
+    "collected_at_kst": "2026-12-09T15:29:47.526213+09:00"
   }
 }
