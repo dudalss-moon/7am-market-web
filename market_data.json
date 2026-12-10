@@ -1,15 +1,15 @@
 {
-  "generated_at_kst": "2026-12-10T19:11:53.745468+09:00",
+  "generated_at_kst": "2026-12-11T07:05:00.934801+09:00",
   "status": "complete",
   "quote_provider": "npay",
   "records": [
     {
       "name": "KOSPI",
       "symbol": "KOSPI",
-      "session_date": "2026-12-09",
-      "close": 5260.88,
-      "previous_close": 5328.41,
-      "change_pct": -1.267,
+      "session_date": "2026-12-10",
+      "close": 5351.09,
+      "previous_close": 5260.88,
+      "change_pct": 1.715,
       "source": "Npay 증권",
       "source_url": "https://m.stock.naver.com/api/index/KOSPI/price",
       "currency_or_unit": "index / local listing currency"
@@ -17,10 +17,10 @@
     {
       "name": "KOSDAQ",
       "symbol": "KOSDAQ",
-      "session_date": "2026-12-09",
-      "close": 724.63,
-      "previous_close": 729.53,
-      "change_pct": -0.672,
+      "session_date": "2026-12-10",
+      "close": 733.78,
+      "previous_close": 724.63,
+      "change_pct": 1.263,
       "source": "Npay 증권",
       "source_url": "https://m.stock.naver.com/api/index/KOSDAQ/price",
       "currency_or_unit": "index / local listing currency"
@@ -28,10 +28,10 @@
     {
       "name": "S&P 500",
       "symbol": ".INX",
-      "session_date": "2026-12-09",
-      "close": 7258.07,
-      "previous_close": 7257.08,
-      "change_pct": 0.014,
+      "session_date": "2026-12-10",
+      "close": 7046.57,
+      "previous_close": 7258.07,
+      "change_pct": -2.914,
       "source": "Npay 증권",
       "source_url": "https://api.stock.naver.com/index/.INX/price",
       "currency_or_unit": "index / local listing currency"
@@ -39,21 +39,21 @@
     {
       "name": "NASDAQ",
       "symbol": ".IXIC",
-      "session_date": "2026-12-09",
-      "close": 24063.38,
-      "previous_close": 24026.11,
-      "change_pct": 0.155,
+      "session_date": "2026-12-10",
+      "close": 23334.34,
+      "previous_close": 24063.38,
+      "change_pct": -3.03,
       "source": "Npay 증권",
-      "source_url": "https://api.stock.naver.com/index/.IXIC/price",
+      "source_url": "https://api.stock.naver.com/index/.IXIC/basic",
       "currency_or_unit": "index / local listing currency"
     },
     {
       "name": "Dow Jones",
       "symbol": ".DJI",
-      "session_date": "2026-12-09",
-      "close": 50735.17,
-      "previous_close": 50738.8,
-      "change_pct": -0.007,
+      "session_date": "2026-12-10",
+      "close": 49148.59,
+      "previous_close": 50735.17,
+      "change_pct": -3.127,
       "source": "Npay 증권",
       "source_url": "https://api.stock.naver.com/index/.DJI/price",
       "currency_or_unit": "index / local listing currency"
@@ -61,10 +61,10 @@
     {
       "name": "Samsung Electronics",
       "symbol": "005930",
-      "session_date": "2026-12-09",
-      "close": 182400.0,
-      "previous_close": 187000.0,
-      "change_pct": -2.46,
+      "session_date": "2026-12-10",
+      "close": 186900.0,
+      "previous_close": 182400.0,
+      "change_pct": 2.467,
       "source": "Npay 증권",
       "source_url": "https://stock.naver.com/api/stockSecurity/items/v2/domestic/005930/daily-prices",
       "currency_or_unit": "index / local listing currency"
@@ -72,10 +72,10 @@
     {
       "name": "SK Hynix",
       "symbol": "000660",
-      "session_date": "2026-12-09",
-      "close": 1229000.0,
-      "previous_close": 1270000.0,
-      "change_pct": -3.228,
+      "session_date": "2026-12-10",
+      "close": 1268000.0,
+      "previous_close": 1229000.0,
+      "change_pct": 3.173,
       "source": "Npay 증권",
       "source_url": "https://stock.naver.com/api/stockSecurity/items/v2/domestic/000660/daily-prices",
       "currency_or_unit": "index / local listing currency"
@@ -83,10 +83,10 @@
     {
       "name": "NVIDIA",
       "symbol": "NVDA.O",
-      "session_date": "2026-12-09",
-      "close": 132.82,
-      "previous_close": 129.86,
-      "change_pct": 2.279,
+      "session_date": "2026-12-10",
+      "close": 125.57,
+      "previous_close": 132.82,
+      "change_pct": -5.459,
       "source": "Npay 증권",
       "source_url": "https://api.stock.naver.com/stock/NVDA.O/price",
       "currency_or_unit": "index / local listing currency"
@@ -94,10 +94,10 @@
     {
       "name": "USD/KRW",
       "symbol": "FX_USDKRW",
-      "session_date": "2026-12-09",
-      "close": 1319.5,
+      "session_date": "2026-12-10",
+      "close": 1332.0,
       "previous_close": 1319.5,
-      "change_pct": 0.0,
+      "change_pct": 0.947,
       "source": "Npay 증권",
       "source_url": "https://api.stock.naver.com/marketindex/exchange/FX_USDKRW/prices",
       "currency_or_unit": "KRW per USD"
@@ -106,20 +106,60 @@
   "failures": {},
   "notice": "Research data; verify timestamps, exchange holidays and licensing before publishing.",
   "market_context": {
-    "status": "unavailable",
-    "collected_at_kst": "2026-12-10T19:12:00.435502+09:00",
-    "markets": [],
-    "failures": {
-      "KOSPI": "ValueError: Source session mismatch",
-      "KOSDAQ": "ValueError: Source session mismatch"
-    }
+    "status": "complete",
+    "collected_at_kst": "2026-12-11T07:05:07.407081+09:00",
+    "markets": [
+      {
+        "market": "KOSPI",
+        "session_date": "2026-12-10",
+        "asof_kst": "2026-12-10T20:15:00+09:00",
+        "source": "Npay 증권",
+        "source_url": "https://m.stock.naver.com/domestic/index/KOSPI/total",
+        "scope": "네이버 지수 화면 집계",
+        "breadth": {
+          "advancing": 431,
+          "unchanged": 53,
+          "declining": 426,
+          "upper_limit": 1,
+          "lower_limit": 0
+        },
+        "net_buy": {
+          "individual": -5682,
+          "foreign": -5429,
+          "institution": 1575
+        },
+        "flow_unit": "억원"
+      },
+      {
+        "market": "KOSDAQ",
+        "session_date": "2026-12-10",
+        "asof_kst": "2026-12-10T20:15:00+09:00",
+        "source": "Npay 증권",
+        "source_url": "https://m.stock.naver.com/domestic/index/KOSDAQ/total",
+        "scope": "네이버 지수 화면 집계",
+        "breadth": {
+          "advancing": 963,
+          "unchanged": 116,
+          "declining": 667,
+          "upper_limit": 5,
+          "lower_limit": 0
+        },
+        "net_buy": {
+          "individual": -687,
+          "foreign": 416,
+          "institution": 441
+        },
+        "flow_unit": "억원"
+      }
+    ],
+    "failures": {}
   },
   "sector_snapshot": {
     "status": "complete",
-    "session_date": "2026-12-09",
-    "asof_kst": "2026-12-09T19:40:00+09:00",
+    "session_date": "2026-12-10",
+    "asof_kst": "2026-12-10T19:40:00+09:00",
     "source": "오늘의종목",
-    "source_url": "https://todaystk.kr/market/2026-12-09",
+    "source_url": "https://todaystk.kr/market/2026-12-10",
     "scope": "원문에 표시된 주요 업종 24개",
     "methodology": "원문 시가총액 가중 등락률",
     "representative_basis": "원문 업종 타일에 표시된 종목",
@@ -127,125 +167,125 @@
     "sectors": [
       {
         "name": "반도체",
-        "change_pct": -2.81,
+        "change_pct": 2.63,
         "representative": "삼성전자"
       },
       {
         "name": "금융",
-        "change_pct": 0.17,
+        "change_pct": -0.31,
         "representative": "삼성생명"
       },
       {
         "name": "전기전자",
-        "change_pct": -0.54,
+        "change_pct": 2.45,
         "representative": "LG에너지솔루션"
       },
       {
         "name": "바이오/제약",
-        "change_pct": 1.59,
+        "change_pct": 0.43,
         "representative": "삼성바이오로직스"
       },
       {
         "name": "기계/장비",
-        "change_pct": -1.2,
+        "change_pct": 1.6,
         "representative": "두산에너빌리티"
       },
       {
         "name": "자동차/부품",
-        "change_pct": 2.11,
+        "change_pct": 1.1,
         "representative": "현대차"
       },
       {
         "name": "조선/해운",
-        "change_pct": 0.9,
+        "change_pct": 0.0,
         "representative": "HD현대중공업"
       },
       {
         "name": "IT/소프트웨어",
-        "change_pct": 0.55,
+        "change_pct": 2.95,
         "representative": "NAVER"
       },
       {
         "name": "2차전지/에너지",
-        "change_pct": 0.16,
+        "change_pct": 0.5,
         "representative": "SK"
       },
       {
         "name": "화학",
-        "change_pct": 0.13,
+        "change_pct": 0.83,
         "representative": "LG화학"
       },
       {
         "name": "방산",
-        "change_pct": 0.12,
+        "change_pct": 0.88,
         "representative": "한화에어로스페이스"
       },
       {
         "name": "철강/금속",
-        "change_pct": -1.07,
+        "change_pct": -0.17,
         "representative": "POSCO홀딩스"
       },
       {
         "name": "식품/음료",
-        "change_pct": 0.95,
+        "change_pct": -0.17,
         "representative": "KT&G"
       },
       {
         "name": "항공/운송",
-        "change_pct": 2.11,
+        "change_pct": -0.4,
         "representative": "현대글로비스"
       },
       {
         "name": "통신",
-        "change_pct": -0.21,
+        "change_pct": 1.57,
         "representative": "SK텔레콤"
       },
       {
         "name": "건설/부동산",
-        "change_pct": -0.97,
+        "change_pct": -0.19,
         "representative": "삼성E&A"
       },
       {
         "name": "게임/엔터테인먼트",
-        "change_pct": 0.93,
+        "change_pct": 1.27,
         "representative": "크래프톤"
       },
       {
         "name": "화장품/뷰티",
-        "change_pct": 0.93,
+        "change_pct": 2.01,
         "representative": "에이피알"
       },
       {
         "name": "유통/소매",
-        "change_pct": -0.27,
+        "change_pct": -0.7,
         "representative": "포스코인터내셔널"
       },
       {
         "name": "의료기기",
-        "change_pct": -0.77,
+        "change_pct": 0.43,
         "representative": "HLB"
       },
       {
         "name": "태양광/신재생에너지",
-        "change_pct": 0.06,
+        "change_pct": 1.42,
         "representative": "한국전력"
       },
       {
         "name": "섬유/의류",
-        "change_pct": 0.55,
+        "change_pct": -0.31,
         "representative": "영원무역"
       },
       {
         "name": "시멘트/건자재",
-        "change_pct": 0.69,
+        "change_pct": -0.64,
         "representative": "KCC"
       },
       {
         "name": "디스플레이",
-        "change_pct": -0.35,
+        "change_pct": 0.62,
         "representative": "LG디스플레이"
       }
     ],
-    "collected_at_kst": "2026-12-10T19:12:01.972519+09:00"
+    "collected_at_kst": "2026-12-11T07:05:08.383437+09:00"
   }
 }
