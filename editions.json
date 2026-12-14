@@ -1,6 +1,25 @@
 {
   "editions": [
     {
+      "date": "2026-12-15",
+      "title": "시장 데이터 브리핑",
+      "has_analysis": false,
+      "markets": [
+        {
+          "name": "KOSPI",
+          "close": 5131.24,
+          "change_pct": 1.321,
+          "session_date": "2026-12-14"
+        },
+        {
+          "name": "KOSDAQ",
+          "close": 734.17,
+          "change_pct": 3.714,
+          "session_date": "2026-12-14"
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "title": "시장 데이터 브리핑",
       "has_analysis": false,
