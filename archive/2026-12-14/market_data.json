@@ -1,5 +1,5 @@
 {
-  "generated_at_kst": "2026-12-14T06:56:58.694357+09:00",
+  "generated_at_kst": "2026-12-14T18:52:28.744606+09:00",
   "status": "complete",
   "quote_provider": "npay",
   "records": [
@@ -106,53 +106,13 @@
   "failures": {},
   "notice": "Research data; verify timestamps, exchange holidays and licensing before publishing.",
   "market_context": {
-    "status": "complete",
-    "collected_at_kst": "2026-12-14T06:57:04.721487+09:00",
-    "markets": [
-      {
-        "market": "KOSPI",
-        "session_date": "2026-12-11",
-        "asof_kst": "2026-12-11T20:15:00+09:00",
-        "source": "Npay 증권",
-        "source_url": "https://m.stock.naver.com/domestic/index/KOSPI/total",
-        "scope": "네이버 지수 화면 집계",
-        "breadth": {
-          "advancing": 118,
-          "unchanged": 25,
-          "declining": 765,
-          "upper_limit": 0,
-          "lower_limit": 0
-        },
-        "net_buy": {
-          "individual": 23093,
-          "foreign": -26647,
-          "institution": -5203
-        },
-        "flow_unit": "억원"
-      },
-      {
-        "market": "KOSDAQ",
-        "session_date": "2026-12-11",
-        "asof_kst": "2026-12-11T20:15:00+09:00",
-        "source": "Npay 증권",
-        "source_url": "https://m.stock.naver.com/domestic/index/KOSDAQ/total",
-        "scope": "네이버 지수 화면 집계",
-        "breadth": {
-          "advancing": 326,
-          "unchanged": 69,
-          "declining": 1351,
-          "upper_limit": 2,
-          "lower_limit": 0
-        },
-        "net_buy": {
-          "individual": 3792,
-          "foreign": -2319,
-          "institution": -1309
-        },
-        "flow_unit": "억원"
-      }
-    ],
-    "failures": {}
+    "status": "unavailable",
+    "collected_at_kst": "2026-12-14T18:52:33.792653+09:00",
+    "markets": [],
+    "failures": {
+      "KOSPI": "ValueError: Source session mismatch",
+      "KOSDAQ": "ValueError: Source session mismatch"
+    }
   },
   "sector_snapshot": {
     "status": "complete",
@@ -286,6 +246,6 @@
         "representative": "LG디스플레이"
       }
     ],
-    "collected_at_kst": "2026-12-14T06:57:05.971480+09:00"
+    "collected_at_kst": "2026-12-14T18:52:34.748810+09:00"
   }
 }
