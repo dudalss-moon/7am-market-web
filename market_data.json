@@ -1,5 +1,5 @@
 {
-  "generated_at_kst": "2026-12-16T06:58:04.392311+09:00",
+  "generated_at_kst": "2026-12-16T18:43:05.284473+09:00",
   "status": "complete",
   "quote_provider": "npay",
   "records": [
@@ -44,7 +44,7 @@
       "previous_close": 23308.75,
       "change_pct": -0.868,
       "source": "Npay 증권",
-      "source_url": "https://api.stock.naver.com/index/.IXIC/basic",
+      "source_url": "https://api.stock.naver.com/index/.IXIC/price",
       "currency_or_unit": "index / local listing currency"
     },
     {
@@ -106,53 +106,13 @@
   "failures": {},
   "notice": "Research data; verify timestamps, exchange holidays and licensing before publishing.",
   "market_context": {
-    "status": "complete",
-    "collected_at_kst": "2026-12-16T06:58:09.920529+09:00",
-    "markets": [
-      {
-        "market": "KOSPI",
-        "session_date": "2026-12-15",
-        "asof_kst": "2026-12-15T20:15:00+09:00",
-        "source": "Npay 증권",
-        "source_url": "https://m.stock.naver.com/domestic/index/KOSPI/total",
-        "scope": "네이버 지수 화면 집계",
-        "breadth": {
-          "advancing": 224,
-          "unchanged": 33,
-          "declining": 651,
-          "upper_limit": 4,
-          "lower_limit": 0
-        },
-        "net_buy": {
-          "individual": 16974,
-          "foreign": -28033,
-          "institution": 2926
-        },
-        "flow_unit": "억원"
-      },
-      {
-        "market": "KOSDAQ",
-        "session_date": "2026-12-15",
-        "asof_kst": "2026-12-15T20:15:00+09:00",
-        "source": "Npay 증권",
-        "source_url": "https://m.stock.naver.com/domestic/index/KOSDAQ/total",
-        "scope": "네이버 지수 화면 집계",
-        "breadth": {
-          "advancing": 759,
-          "unchanged": 84,
-          "declining": 904,
-          "upper_limit": 5,
-          "lower_limit": 0
-        },
-        "net_buy": {
-          "individual": 389,
-          "foreign": -1450,
-          "institution": 1102
-        },
-        "flow_unit": "억원"
-      }
-    ],
-    "failures": {}
+    "status": "unavailable",
+    "collected_at_kst": "2026-12-16T18:43:11.347782+09:00",
+    "markets": [],
+    "failures": {
+      "KOSPI": "ValueError: Source session mismatch",
+      "KOSDAQ": "ValueError: Source session mismatch"
+    }
   },
   "sector_snapshot": {
     "status": "complete",
@@ -286,6 +246,6 @@
         "representative": "LG디스플레이"
       }
     ],
-    "collected_at_kst": "2026-12-16T06:58:10.776331+09:00"
+    "collected_at_kst": "2026-12-16T18:43:14.288378+09:00"
   }
 }
