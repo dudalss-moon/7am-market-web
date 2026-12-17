@@ -1,5 +1,5 @@
 {
-  "generated_at_kst": "2026-12-17T07:05:19.617224+09:00",
+  "generated_at_kst": "2026-12-17T11:04:59.591028+09:00",
   "status": "complete",
   "quote_provider": "npay",
   "records": [
@@ -44,7 +44,7 @@
       "previous_close": 23106.43,
       "change_pct": 1.48,
       "source": "Npay 증권",
-      "source_url": "https://api.stock.naver.com/index/.IXIC/basic",
+      "source_url": "https://api.stock.naver.com/index/.IXIC/price",
       "currency_or_unit": "index / local listing currency"
     },
     {
@@ -106,53 +106,13 @@
   "failures": {},
   "notice": "Research data; verify timestamps, exchange holidays and licensing before publishing.",
   "market_context": {
-    "status": "complete",
-    "collected_at_kst": "2026-12-17T07:05:27.559547+09:00",
-    "markets": [
-      {
-        "market": "KOSPI",
-        "session_date": "2026-12-16",
-        "asof_kst": "2026-12-16T20:15:00+09:00",
-        "source": "Npay 증권",
-        "source_url": "https://m.stock.naver.com/domestic/index/KOSPI/total",
-        "scope": "네이버 지수 화면 집계",
-        "breadth": {
-          "advancing": 299,
-          "unchanged": 48,
-          "declining": 562,
-          "upper_limit": 1,
-          "lower_limit": 0
-        },
-        "net_buy": {
-          "individual": -2072,
-          "foreign": -9316,
-          "institution": 2146
-        },
-        "flow_unit": "억원"
-      },
-      {
-        "market": "KOSDAQ",
-        "session_date": "2026-12-16",
-        "asof_kst": "2026-12-16T20:15:00+09:00",
-        "source": "Npay 증권",
-        "source_url": "https://m.stock.naver.com/domestic/index/KOSDAQ/total",
-        "scope": "네이버 지수 화면 집계",
-        "breadth": {
-          "advancing": 613,
-          "unchanged": 77,
-          "declining": 1055,
-          "upper_limit": 6,
-          "lower_limit": 0
-        },
-        "net_buy": {
-          "individual": 3616,
-          "foreign": -3165,
-          "institution": -535
-        },
-        "flow_unit": "억원"
-      }
-    ],
-    "failures": {}
+    "status": "unavailable",
+    "collected_at_kst": "2026-12-17T11:05:04.705859+09:00",
+    "markets": [],
+    "failures": {
+      "KOSPI": "ValueError: Source market is not closed",
+      "KOSDAQ": "ValueError: Source market is not closed"
+    }
   },
   "sector_snapshot": {
     "status": "complete",
@@ -286,6 +246,6 @@
         "representative": "LG디스플레이"
       }
     ],
-    "collected_at_kst": "2026-12-17T07:05:42.431115+09:00"
+    "collected_at_kst": "2026-12-17T11:05:05.818728+09:00"
   }
 }
