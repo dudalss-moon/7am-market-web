@@ -1,5 +1,5 @@
 {
-  "generated_at_kst": "2026-12-18T07:03:40.837499+09:00",
+  "generated_at_kst": "2026-12-18T10:15:10.822439+09:00",
   "status": "complete",
   "quote_provider": "npay",
   "records": [
@@ -33,7 +33,7 @@
       "previous_close": 6974.08,
       "change_pct": 3.191,
       "source": "Npay 증권",
-      "source_url": "https://api.stock.naver.com/index/.INX/basic",
+      "source_url": "https://api.stock.naver.com/index/.INX/price",
       "currency_or_unit": "index / local listing currency"
     },
     {
@@ -44,7 +44,7 @@
       "previous_close": 23448.5,
       "change_pct": 4.144,
       "source": "Npay 증권",
-      "source_url": "https://api.stock.naver.com/index/.IXIC/basic",
+      "source_url": "https://api.stock.naver.com/index/.IXIC/price",
       "currency_or_unit": "index / local listing currency"
     },
     {
@@ -55,7 +55,7 @@
       "previous_close": 47916.42,
       "change_pct": 2.207,
       "source": "Npay 증권",
-      "source_url": "https://api.stock.naver.com/index/.DJI/basic",
+      "source_url": "https://api.stock.naver.com/index/.DJI/price",
       "currency_or_unit": "index / local listing currency"
     },
     {
@@ -95,9 +95,9 @@
       "name": "USD/KRW",
       "symbol": "FX_USDKRW",
       "session_date": "2026-12-17",
-      "close": 1341.3,
+      "close": 1341.8,
       "previous_close": 1356.5,
-      "change_pct": -1.121,
+      "change_pct": -1.084,
       "source": "Npay 증권",
       "source_url": "https://api.stock.naver.com/marketindex/exchange/FX_USDKRW/prices",
       "currency_or_unit": "KRW per USD"
@@ -106,53 +106,13 @@
   "failures": {},
   "notice": "Research data; verify timestamps, exchange holidays and licensing before publishing.",
   "market_context": {
-    "status": "complete",
-    "collected_at_kst": "2026-12-18T07:03:50.983352+09:00",
-    "markets": [
-      {
-        "market": "KOSPI",
-        "session_date": "2026-12-17",
-        "asof_kst": "2026-12-17T20:15:00+09:00",
-        "source": "Npay 증권",
-        "source_url": "https://m.stock.naver.com/domestic/index/KOSPI/total",
-        "scope": "네이버 지수 화면 집계",
-        "breadth": {
-          "advancing": 575,
-          "unchanged": 45,
-          "declining": 287,
-          "upper_limit": 1,
-          "lower_limit": 0
-        },
-        "net_buy": {
-          "individual": -4618,
-          "foreign": -4259,
-          "institution": 8578
-        },
-        "flow_unit": "억원"
-      },
-      {
-        "market": "KOSDAQ",
-        "session_date": "2026-12-17",
-        "asof_kst": "2026-12-17T20:15:00+09:00",
-        "source": "Npay 증권",
-        "source_url": "https://m.stock.naver.com/domestic/index/KOSDAQ/total",
-        "scope": "네이버 지수 화면 집계",
-        "breadth": {
-          "advancing": 867,
-          "unchanged": 101,
-          "declining": 778,
-          "upper_limit": 5,
-          "lower_limit": 0
-        },
-        "net_buy": {
-          "individual": -1397,
-          "foreign": 373,
-          "institution": 901
-        },
-        "flow_unit": "억원"
-      }
-    ],
-    "failures": {}
+    "status": "unavailable",
+    "collected_at_kst": "2026-12-18T10:15:16.747521+09:00",
+    "markets": [],
+    "failures": {
+      "KOSPI": "ValueError: Source market is not closed",
+      "KOSDAQ": "ValueError: Source market is not closed"
+    }
   },
   "sector_snapshot": {
     "status": "complete",
@@ -286,6 +246,6 @@
         "representative": "LG디스플레이"
       }
     ],
-    "collected_at_kst": "2026-12-18T07:03:54.423940+09:00"
+    "collected_at_kst": "2026-12-18T10:15:17.845178+09:00"
   }
 }
