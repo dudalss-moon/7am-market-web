@@ -1,0 +1,162 @@
+{
+  "generated_at_kst": "2026-12-19T07:02:05.619345+09:00",
+  "status": "complete",
+  "quote_provider": "npay",
+  "records": [
+    {
+      "name": "KOSPI",
+      "symbol": "KOSPI",
+      "session_date": "2026-12-18",
+      "close": 5150.48,
+      "previous_close": 5153.66,
+      "change_pct": -0.062,
+      "source": "Npay 증권",
+      "source_url": "https://m.stock.naver.com/api/index/KOSPI/price",
+      "currency_or_unit": "index / local listing currency"
+    },
+    {
+      "name": "KOSDAQ",
+      "symbol": "KOSDAQ",
+      "session_date": "2026-12-18",
+      "close": 746.92,
+      "previous_close": 743.46,
+      "change_pct": 0.465,
+      "source": "Npay 증권",
+      "source_url": "https://m.stock.naver.com/api/index/KOSDAQ/price",
+      "currency_or_unit": "index / local listing currency"
+    },
+    {
+      "name": "S&P 500",
+      "symbol": ".INX",
+      "session_date": "2026-12-18",
+      "close": 7301.33,
+      "previous_close": 7196.6,
+      "change_pct": 1.455,
+      "source": "Npay 증권",
+      "source_url": "https://api.stock.naver.com/index/.INX/price",
+      "currency_or_unit": "index / local listing currency"
+    },
+    {
+      "name": "NASDAQ",
+      "symbol": ".IXIC",
+      "session_date": "2026-12-18",
+      "close": 24888.18,
+      "previous_close": 24420.18,
+      "change_pct": 1.916,
+      "source": "Npay 증권",
+      "source_url": "https://api.stock.naver.com/index/.IXIC/basic",
+      "currency_or_unit": "index / local listing currency"
+    },
+    {
+      "name": "Dow Jones",
+      "symbol": ".DJI",
+      "session_date": "2026-12-18",
+      "close": 49574.63,
+      "previous_close": 48973.79,
+      "change_pct": 1.227,
+      "source": "Npay 증권",
+      "source_url": "https://api.stock.naver.com/index/.DJI/price",
+      "currency_or_unit": "index / local listing currency"
+    },
+    {
+      "name": "Samsung Electronics",
+      "symbol": "005930",
+      "session_date": "2026-12-18",
+      "close": 178100.0,
+      "previous_close": 179000.0,
+      "change_pct": -0.503,
+      "source": "Npay 증권",
+      "source_url": "https://stock.naver.com/api/stockSecurity/items/v2/domestic/005930/daily-prices",
+      "currency_or_unit": "index / local listing currency"
+    },
+    {
+      "name": "SK Hynix",
+      "symbol": "000660",
+      "session_date": "2026-12-18",
+      "close": 1225000.0,
+      "previous_close": 1224000.0,
+      "change_pct": 0.082,
+      "source": "Npay 증권",
+      "source_url": "https://stock.naver.com/api/stockSecurity/items/v2/domestic/000660/daily-prices",
+      "currency_or_unit": "index / local listing currency"
+    },
+    {
+      "name": "NVIDIA",
+      "symbol": "NVDA.O",
+      "session_date": "2026-12-18",
+      "close": 141.22,
+      "previous_close": 137.77,
+      "change_pct": 2.504,
+      "source": "Npay 증권",
+      "source_url": "https://api.stock.naver.com/stock/NVDA.O/price",
+      "currency_or_unit": "index / local listing currency"
+    },
+    {
+      "name": "USD/KRW",
+      "symbol": "FX_USDKRW",
+      "session_date": "2026-12-18",
+      "close": 1345.0,
+      "previous_close": 1341.8,
+      "change_pct": 0.238,
+      "source": "Npay 증권",
+      "source_url": "https://api.stock.naver.com/marketindex/exchange/FX_USDKRW/prices",
+      "currency_or_unit": "KRW per USD"
+    }
+  ],
+  "failures": {},
+  "notice": "Research data; verify timestamps, exchange holidays and licensing before publishing.",
+  "market_context": {
+    "status": "complete",
+    "collected_at_kst": "2026-12-19T07:02:13.623783+09:00",
+    "markets": [
+      {
+        "market": "KOSPI",
+        "session_date": "2026-12-18",
+        "asof_kst": "2026-12-18T20:15:00+09:00",
+        "source": "Npay 증권",
+        "source_url": "https://m.stock.naver.com/domestic/index/KOSPI/total",
+        "scope": "네이버 지수 화면 집계",
+        "breadth": {
+          "advancing": 389,
+          "unchanged": 50,
+          "declining": 468,
+          "upper_limit": 0,
+          "lower_limit": 0
+        },
+        "net_buy": {
+          "individual": -2451,
+          "foreign": -2675,
+          "institution": 4440
+        },
+        "flow_unit": "억원"
+      },
+      {
+        "market": "KOSDAQ",
+        "session_date": "2026-12-18",
+        "asof_kst": "2026-12-18T20:15:00+09:00",
+        "source": "Npay 증권",
+        "source_url": "https://m.stock.naver.com/domestic/index/KOSDAQ/total",
+        "scope": "네이버 지수 화면 집계",
+        "breadth": {
+          "advancing": 936,
+          "unchanged": 95,
+          "declining": 716,
+          "upper_limit": 6,
+          "lower_limit": 0
+        },
+        "net_buy": {
+          "individual": -1537,
+          "foreign": 797,
+          "institution": 1035
+        },
+        "flow_unit": "억원"
+      }
+    ],
+    "failures": {}
+  },
+  "sector_snapshot": {
+    "status": "unavailable",
+    "sectors": [],
+    "reason": "ValueError: Unexpected source redirect"
+  }
+}

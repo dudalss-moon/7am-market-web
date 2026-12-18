@@ -1,6 +1,25 @@
 {
   "editions": [
     {
+      "date": "2026-12-19",
+      "title": "토요일 휴장, 금요일 코스피는 보합·코스닥은 상승",
+      "has_analysis": true,
+      "markets": [
+        {
+          "name": "KOSPI",
+          "close": 5150.48,
+          "change_pct": -0.062,
+          "session_date": "2026-12-18"
+        },
+        {
+          "name": "KOSDAQ",
+          "close": 746.92,
+          "change_pct": 0.465,
+          "session_date": "2026-12-18"
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "title": "시장 데이터 브리핑",
       "has_analysis": false,
