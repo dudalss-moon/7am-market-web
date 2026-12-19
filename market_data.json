@@ -1,5 +1,5 @@
 {
-  "generated_at_kst": "2026-12-19T07:02:50.050679+09:00",
+  "generated_at_kst": "2026-12-19T10:02:08.781707+09:00",
   "status": "complete",
   "quote_provider": "npay",
   "records": [
@@ -44,7 +44,7 @@
       "previous_close": 24420.18,
       "change_pct": 1.916,
       "source": "Npay 증권",
-      "source_url": "https://api.stock.naver.com/index/.IXIC/basic",
+      "source_url": "https://api.stock.naver.com/index/.IXIC/price",
       "currency_or_unit": "index / local listing currency"
     },
     {
@@ -107,7 +107,7 @@
   "notice": "Research data; verify timestamps, exchange holidays and licensing before publishing.",
   "market_context": {
     "status": "complete",
-    "collected_at_kst": "2026-12-19T07:02:57.715434+09:00",
+    "collected_at_kst": "2026-12-19T10:02:16.147797+09:00",
     "markets": [
       {
         "market": "KOSPI",
