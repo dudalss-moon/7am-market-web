@@ -1,5 +1,5 @@
 {
-  "generated_at_kst": "2026-12-19T10:02:08.781707+09:00",
+  "generated_at_kst": "2026-12-20T06:58:22.708528+09:00",
   "status": "complete",
   "quote_provider": "npay",
   "records": [
@@ -107,7 +107,7 @@
   "notice": "Research data; verify timestamps, exchange holidays and licensing before publishing.",
   "market_context": {
     "status": "complete",
-    "collected_at_kst": "2026-12-19T10:02:16.147797+09:00",
+    "collected_at_kst": "2026-12-20T06:58:29.674810+09:00",
     "markets": [
       {
         "market": "KOSPI",
