@@ -1,5 +1,5 @@
 {
-  "generated_at_kst": "2026-12-22T07:02:01.641132+09:00",
+  "generated_at_kst": "2026-12-22T12:03:15.374746+09:00",
   "status": "complete",
   "quote_provider": "npay",
   "records": [
@@ -44,7 +44,7 @@
       "previous_close": 24888.18,
       "change_pct": 0.519,
       "source": "Npay 증권",
-      "source_url": "https://api.stock.naver.com/index/.IXIC/basic",
+      "source_url": "https://api.stock.naver.com/index/.IXIC/price",
       "currency_or_unit": "index / local listing currency"
     },
     {
@@ -95,9 +95,9 @@
       "name": "USD/KRW",
       "symbol": "FX_USDKRW",
       "session_date": "2026-12-21",
-      "close": 1335.0,
+      "close": 1335.5,
       "previous_close": 1345.0,
-      "change_pct": -0.743,
+      "change_pct": -0.706,
       "source": "Npay 증권",
       "source_url": "https://api.stock.naver.com/marketindex/exchange/FX_USDKRW/prices",
       "currency_or_unit": "KRW per USD"
@@ -106,53 +106,13 @@
   "failures": {},
   "notice": "Research data; verify timestamps, exchange holidays and licensing before publishing.",
   "market_context": {
-    "status": "complete",
-    "collected_at_kst": "2026-12-22T07:02:08.183786+09:00",
-    "markets": [
-      {
-        "market": "KOSPI",
-        "session_date": "2026-12-21",
-        "asof_kst": "2026-12-21T20:15:00+09:00",
-        "source": "Npay 증권",
-        "source_url": "https://m.stock.naver.com/domestic/index/KOSPI/total",
-        "scope": "네이버 지수 화면 집계",
-        "breadth": {
-          "advancing": 576,
-          "unchanged": 45,
-          "declining": 286,
-          "upper_limit": 2,
-          "lower_limit": 0
-        },
-        "net_buy": {
-          "individual": -8689,
-          "foreign": -4757,
-          "institution": 13015
-        },
-        "flow_unit": "억원"
-      },
-      {
-        "market": "KOSDAQ",
-        "session_date": "2026-12-21",
-        "asof_kst": "2026-12-21T20:15:00+09:00",
-        "source": "Npay 증권",
-        "source_url": "https://m.stock.naver.com/domestic/index/KOSDAQ/total",
-        "scope": "네이버 지수 화면 집계",
-        "breadth": {
-          "advancing": 1080,
-          "unchanged": 90,
-          "declining": 578,
-          "upper_limit": 10,
-          "lower_limit": 0
-        },
-        "net_buy": {
-          "individual": 155,
-          "foreign": -1104,
-          "institution": 1287
-        },
-        "flow_unit": "억원"
-      }
-    ],
-    "failures": {}
+    "status": "unavailable",
+    "collected_at_kst": "2026-12-22T12:03:22.949018+09:00",
+    "markets": [],
+    "failures": {
+      "KOSPI": "ValueError: Source market is not closed",
+      "KOSDAQ": "ValueError: Source market is not closed"
+    }
   },
   "sector_snapshot": {
     "status": "complete",
@@ -286,6 +246,6 @@
         "representative": "KCC"
       }
     ],
-    "collected_at_kst": "2026-12-22T07:02:09.399424+09:00"
+    "collected_at_kst": "2026-12-22T12:03:24.282133+09:00"
   }
 }
