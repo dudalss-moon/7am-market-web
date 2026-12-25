@@ -1,5 +1,5 @@
 {
-  "generated_at_kst": "2026-12-25T06:57:21.362103+09:00",
+  "generated_at_kst": "2026-12-25T11:12:18.227596+09:00",
   "status": "complete",
   "quote_provider": "npay",
   "records": [
@@ -95,9 +95,9 @@
       "name": "USD/KRW",
       "symbol": "FX_USDKRW",
       "session_date": "2026-12-24",
-      "close": 1334.5,
+      "close": 1334.1,
       "previous_close": 1338.5,
-      "change_pct": -0.299,
+      "change_pct": -0.329,
       "source": "Npay 증권",
       "source_url": "https://api.stock.naver.com/marketindex/exchange/FX_USDKRW/prices",
       "currency_or_unit": "KRW per USD"
@@ -107,7 +107,7 @@
   "notice": "Research data; verify timestamps, exchange holidays and licensing before publishing.",
   "market_context": {
     "status": "complete",
-    "collected_at_kst": "2026-12-25T06:57:27.769646+09:00",
+    "collected_at_kst": "2026-12-25T11:12:24.987934+09:00",
     "markets": [
       {
         "market": "KOSPI",
@@ -286,6 +286,6 @@
         "representative": "LG디스플레이"
       }
     ],
-    "collected_at_kst": "2026-12-25T06:57:28.976702+09:00"
+    "collected_at_kst": "2026-12-25T11:12:26.216612+09:00"
   }
 }
